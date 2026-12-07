@@ -192,10 +192,10 @@ export default function Footer() {
             © {new Date().getFullYear()} HC Workforce Solutions LLC. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
-            <Link href="/contact" className="text-white/50 text-sm hover:text-brand-gold transition-colors">
+            <Link href="/privacy-policy" className="text-white/50 text-sm hover:text-brand-gold transition-colors">
               Privacy Policy
             </Link>
-            <Link href="/contact" className="text-white/50 text-sm hover:text-brand-gold transition-colors">
+            <Link href="/terms-of-service" className="text-white/50 text-sm hover:text-brand-gold transition-colors">
               Terms of Service
             </Link>
           </div>

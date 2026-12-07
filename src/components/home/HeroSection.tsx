@@ -51,7 +51,7 @@ export default function HeroSection() {
               {[
                 "Pre-screened & reference-checked staff",
                 "24-hour response guarantee",
-                "8 staffing categories",
+                "9 staffing categories",
               ].map((item) => (
                 <div key={item} className="flex items-center gap-2">
                   <CheckCircle2 size={15} className="text-brand-gold flex-shrink-0" />

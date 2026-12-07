@@ -10,18 +10,20 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          navy:     "#0A1628",
+          navy:     "#10243D",
           blue:     "#1B3A6B",
-          gold:     "#C9A84C",
-          "gold-light": "#E8C96D",
+          gold:     "#B49A60",
+          "gold-light": "#C9B078",
+          ivory:    "#F7F5F0",
           slate:    "#4A5568",
-          "light-gray": "#F8F9FC",
+          "light-gray": "#F7F5F0",
           white:    "#FFFFFF",
         },
       },
       fontFamily: {
         sans: ["Inter", "system-ui", "sans-serif"],
-        heading: ["'Plus Jakarta Sans'", "Inter", "sans-serif"],
+        heading: ["Inter", "system-ui", "sans-serif"],
+        serif: ["'Playfair Display'", "Georgia", "serif"],
       },
       boxShadow: {
         card: "0 4px 24px rgba(10,22,40,0.08)",
