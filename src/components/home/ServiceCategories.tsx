@@ -1,107 +1,82 @@
 import Link from "next/link";
-import {
-  Briefcase,
-  UtensilsCrossed,
-  Sparkles,
-  HeartPulse,
-  ShoppingBag,
-  Factory,
-  Home,
-  Clock,
-  ArrowRight,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
-const categories = [
+const divisions = [
   {
-    icon: Briefcase,
     id: "corporate",
-    title: "Corporate & Administrative",
-    desc: "Receptionists, admin assistants, office coordinators, front desk, customer service, and data entry staff.",
+    title: "Corporate & Business Support",
+    desc: "Office administrators, executive assistants, receptionists, HR, finance, and customer service professionals for businesses of all sizes.",
+    href: "/our-expertise#corporate",
   },
   {
-    icon: UtensilsCrossed,
     id: "hospitality",
-    title: "Hospitality Staffing",
-    desc: "Hotel front office, room attendants, housekeeping, restaurant, and food & beverage personnel.",
+    title: "Hospitality & Lifestyle",
+    desc: "Front office, food and beverage, housekeeping, events, and service staff for hotels, restaurants, resorts, and lifestyle establishments.",
+    href: "/our-expertise#hospitality",
   },
   {
-    icon: Sparkles,
-    id: "housekeeping",
-    title: "Housekeeping & Facilities",
-    desc: "Commercial cleaners, office housekeepers, janitorial staff, utility workers, and public area attendants.",
-  },
-  {
-    icon: HeartPulse,
-    id: "healthcare",
-    title: "Healthcare & Medical Support",
-    desc: "Caregivers, healthcare assistants, patient support, clinic and hospital support personnel.",
-  },
-  {
-    icon: ShoppingBag,
-    id: "retail",
-    title: "Retail & Customer Service",
-    desc: "Cashiers, sales associates, merchandisers, customer service reps, and inventory staff.",
-  },
-  {
-    icon: Factory,
-    id: "industrial",
-    title: "Industrial & Operational",
-    desc: "Factory workers, warehouse personnel, production workers, logistics support, and packing staff.",
-  },
-  {
-    icon: Home,
     id: "household",
-    title: "Household Staffing",
-    desc: "Housekeepers, nannies, domestic helpers, elderly support workers, live-in and live-out staff.",
+    title: "Private Household & Estate Staffing",
+    desc: "Housekeepers, private chefs, maintenance staff, gardeners, personal assistants, and estate professionals for private residences.",
+    href: "/our-expertise#household",
+    featured: true,
   },
   {
-    icon: Clock,
-    id: "temporary",
-    title: "Temporary, Contract & Long-Term",
-    desc: "Flexible staffing models: temporary, contract, seasonal, and permanent placements.",
+    id: "operations",
+    title: "Workforce & Operations",
+    desc: "Factory, warehouse, logistics, industrial, retail, and healthcare support staff for operational and commercial environments.",
+    href: "/our-expertise#operations",
   },
 ];
 
 export default function ServiceCategories() {
   return (
-    <section className="section-padding bg-brand-light-gray">
+    <section className="section-padding bg-brand-ivory">
       <div className="container-max">
-        {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="section-label mb-3">What We Do</p>
-          <div className="gold-divider mx-auto mb-6" />
-          <h2 className="section-title mb-4">
-            Staffing Solutions Across Every Sector
-          </h2>
-          <p className="section-subtitle">
-            From corporate offices to hospitality venues, healthcare facilities to family homes —
-            we have the right staffing solution for your needs.
-          </p>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <p className="text-brand-gold text-xs font-semibold uppercase tracking-widest mb-4">
+              Our Expertise
+            </p>
+            <div className="w-10 h-0.5 bg-brand-gold mb-5" />
+            <h2 className="font-serif text-3xl sm:text-4xl font-normal text-brand-navy leading-snug">
+              Four Areas of Specialisation
+            </h2>
+          </div>
+          <Link href="/our-expertise" className="btn-secondary text-sm self-start md:self-end">
+            View All <ArrowRight size={15} />
+          </Link>
         </div>
 
-        {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {categories.map(({ icon: Icon, id, title, desc }) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          {divisions.map(({ id, title, desc, href, featured }) => (
             <Link
               key={id}
-              href={`/services#${id}`}
-              className="card group hover:border-brand-gold/30 border border-transparent cursor-pointer"
+              href={href}
+              className={`group rounded-2xl p-8 border transition-all duration-200 hover:shadow-card ${
+                featured
+                  ? "bg-brand-navy border-brand-navy text-white"
+                  : "bg-white border-gray-200 hover:border-brand-gold/40"
+              }`}
             >
-              <div className="w-12 h-12 bg-brand-gold/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-gold/20 transition-colors">
-                <Icon size={22} className="text-brand-gold" />
-              </div>
-              <h3 className="text-brand-navy font-bold text-base mb-2 group-hover:text-brand-gold transition-colors">
+              <div className="w-8 h-0.5 bg-brand-gold mb-6" />
+              <h3 className={`font-semibold text-base mb-3 group-hover:text-brand-gold transition-colors ${
+                featured ? "text-white" : "text-brand-navy"
+              }`}>
                 {title}
               </h3>
-              <p className="text-brand-slate text-sm leading-relaxed">{desc}</p>
+              <p className={`text-sm leading-relaxed mb-5 ${
+                featured ? "text-white/60" : "text-brand-slate"
+              }`}>
+                {desc}
+              </p>
+              <div className={`flex items-center gap-2 text-xs font-semibold ${
+                featured ? "text-brand-gold" : "text-brand-gold"
+              }`}>
+                Learn more <ArrowRight size={13} />
+              </div>
             </Link>
           ))}
-        </div>
-
-        <div className="text-center mt-12">
-          <Link href="/services" className="btn-primary">
-            View All Services <ArrowRight size={16} />
-          </Link>
         </div>
       </div>
     </section>
