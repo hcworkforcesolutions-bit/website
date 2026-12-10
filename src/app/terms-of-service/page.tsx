@@ -59,8 +59,6 @@ Consent to introduction: You consent to HC Workforce Solutions LLC sharing your 
 
 Confidentiality: Details of employers and placement opportunities shared with you during a recruitment process are confidential. You may not disclose employer details or any information designated as confidential to third parties without our prior written consent. This obligation does not restrict any rights you may have under applicable law.
 
-No fees to candidates: HC Workforce Solutions LLC does not charge fees to candidates for our recruitment services. Any party claiming to represent HC Workforce Solutions LLC and requesting payment from a candidate should be reported to us immediately at info@hcworkforcesolutions.com.
-
 Communication preferences: By submitting your details, you consent to HC Workforce Solutions LLC contacting you by email or WhatsApp regarding relevant opportunities. You may withdraw this consent at any time.`,
   },
   {
