@@ -40,15 +40,13 @@ Accuracy of information: You will provide accurate, complete, and lawful informa
 
 Use of candidate information: Candidate information shared with you is provided solely for the purpose of evaluating their suitability for the specified role. You may not share, store, or use candidate personal data for any other purpose, nor disclose it to any third party without our prior written consent. This obligation survives the conclusion of any recruitment process.
 
-Confidentiality: You will treat all information shared by HC Workforce Solutions LLC — including candidate profiles, agency processes, and pricing — as confidential.
+Confidentiality: You will treat all information shared by HC Workforce Solutions LLC — including candidate profiles and agency processes — as confidential.
 
-Fees: Placement fees and terms are agreed separately in writing before any candidate introduction. Fees become payable upon acceptance of a candidate introduction, as defined in the agreed fee schedule.
-
-Non-circumvention: If you, your organisation, or any associated party engages a candidate introduced by HC Workforce Solutions LLC — whether for the originally specified role or any other position — within 12 months of the date of introduction, the agreed placement fee applies in full. This obligation applies whether engagement occurs directly or through a third party.
+Engagements: All recruitment engagements are subject to mutually agreed terms and conditions outlined in the applicable written service agreement.
 
 Conduct: All interactions with candidates and with HC Workforce Solutions LLC must be lawful, respectful, and compliant with the Labour Code of the Republic of Armenia and any other applicable employment laws in your jurisdiction.
 
-Replacement: Where a placement falls through within an agreed replacement period (as stated in your fee agreement), HC Workforce Solutions LLC will make reasonable efforts to source an alternative candidate at no additional placement fee.`,
+These Terms govern the use of this website and general engagement with HC Workforce Solutions LLC. They do not constitute a binding recruitment service agreement and do not override or supersede any signed service agreement between HC Workforce Solutions LLC and an employer client.`,
   },
   {
     id: "candidate-terms",
@@ -59,7 +57,7 @@ Accuracy: All information you provide — including work history, qualifications
 
 Consent to introduction: You consent to HC Workforce Solutions LLC sharing your professional profile and relevant information with specific prospective employers for the purpose of a named recruitment process. You will be informed before any specific introduction to an employer is made.
 
-Confidentiality: Details of employers and placement opportunities shared with you during a recruitment process are confidential. You may not disclose employer details, compensation packages, or any information designated as confidential to third parties without our prior written consent.
+Confidentiality: Details of employers and placement opportunities shared with you during a recruitment process are confidential. You may not disclose employer details or any information designated as confidential to third parties without our prior written consent. This obligation does not restrict any rights you may have under applicable law.
 
 No fees to candidates: HC Workforce Solutions LLC does not charge fees to candidates for our recruitment services. Any party claiming to represent HC Workforce Solutions LLC and requesting payment from a candidate should be reported to us immediately at info@hcworkforcesolutions.com.
 
@@ -67,13 +65,14 @@ Communication preferences: By submitting your details, you consent to HC Workfor
   },
   {
     id: "confidential",
-    title: "Confidential and VIP Engagements",
-    content: `HC Workforce Solutions LLC handles private household, VIP, and high-profile placements with complete discretion. Where an engagement is designated as confidential:
+    title: "Confidentiality and Professional Discretion",
+    content: `HC Workforce Solutions LLC handles all placements with complete discretion. Where an engagement is designated as confidential by either party:
 
 — The employer's identity will not be disclosed to candidates beyond what is strictly necessary for the interview and placement process.
 — The candidate's identity will not be disclosed to the employer beyond what is strictly necessary for the same process.
-— Neither employer nor candidate will publicly reference, discuss, or share details of the engagement — including the nature of the role, the parties involved, or the terms of the placement — without the prior written consent of all parties.
+— Neither employer nor candidate will publicly reference, discuss, or share details of the engagement — including the nature of the role or the parties involved — without the prior written consent of all parties.
 — HC Workforce Solutions LLC will not reference any confidential engagement in marketing materials, case studies, or public communications without the explicit written consent of the employer.
+— Nothing in this section restricts either party from making disclosures required by applicable law, court order, or regulatory authority.
 
 Both parties to a confidential engagement are expected to maintain these standards indefinitely after the conclusion of the placement process.`,
   },
@@ -119,7 +118,7 @@ We make reasonable efforts to screen and verify candidates, but we cannot guaran
 — Loss of data or inability to access the website
 — Any reliance on information provided through the website
 
-Our total aggregate liability to you in connection with any services shall not exceed the total placement fees paid to us in relation to the specific engagement to which the claim relates.
+Our total aggregate liability to you in connection with any services shall be limited to the fullest extent permitted by applicable Armenian law.
 
 Nothing in these Terms limits our liability for fraud, gross negligence, or any other matter that cannot be excluded under Armenian law.`,
   },
